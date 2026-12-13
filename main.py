@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Writes one game character's Yelp review of its player to entry.txt."""
+"""Writes one game character's Yelp review of its player to entry.txt.
+
+The joke lands from the village guard's perspective: years of loyal
+service repaid with looting, a marriage of convenience, and the bill.
+"""
 import os
 
 LINE = (
